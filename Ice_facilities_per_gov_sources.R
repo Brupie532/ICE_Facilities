@@ -67,7 +67,9 @@ scrape_page <- function(page_num) {
   )
 }
 
+# Retrieve data for each page
 all_locations <- map_dfr(0:8, scrape_page)
 
+#view tibble
 all_locations
 
