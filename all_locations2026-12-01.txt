@@ -1,0 +1,181 @@
+name	office	street_address	city	state	country
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
+Adams County Correctional Center	New Orleans Field Office	20 Hobo Forks Road	Natchez	 MS 39120	United States
+Adelanto ICE Processing Center	Los Angeles Field Office	Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road	Adelanto	 CA 92301	United States
+Alamance County Detention Center	Atlanta Field Office	109 South Maple Street	Graham	 NC 27253	United States
+Allen Parish Public Safety Complex	New Orleans Field Office	7340 Highway 26 W	Oberlin	 LA 70655	United States
+Anchorage Correctional Complex	Seattle Field Office	1400 E Fourth Ave	Anchorage	 AK 99501	United States
+Appleton Detention Facility	St. Paul Field Office	445 S. Munsterman Street	Appleton	 MN 56208	United States
+Baker County Detention Center	Miami Field Office	1 Sheriff's Office Drive	MacClenny	 FL 32063	United States
+Bluebonnet Detention Facility	Dallas Field Office	400 2nd Street	Anson	 TX 79501	United States
+Boone County Jail	Chicago Field Office	3020 Conrad Lane	Burlington	 KY 41005	United States
+Brooks County Detention Center	Harlingen Field Office	901 County Road 201	Falfurrias	 TX 78355	United States
+Broome County Correctional Facility	Buffalo Field Office	155 Lt. VanWinkle Drive	Binghamton	 NY 13905	United States
+Broward Transitional Center	Miami Field Office	3900 N. Powerline Road	Pompano Beach	 FL 33073	United States
+Buffalo (Batavia) Service Processing Center	Buffalo Field Office	4250 Federal Drive	Batavia	 NY 14020	United States
+Burleigh County Detention Center	St. Paul Field Office	4000 Apple Creek Road	Bismarck	 ND 58504	United States
+Butler County Sheriff’s Office	Detroit Field Office	705 Hanover Street	Hamilton	 OH 45011	United States
+Calhoun County Correctional Center	Detroit Field Office	185 E. Michigan Street	Battle Creek	 MI 49014	United States
+California City Detention Facility	San Francisco Field Office	22844 Virginia Boulevard	California City	 CA 93505	United States
+Campbell County Detention Center	Chicago Field Office	601 Central Avenue	Newport	 KY 41071	United States
+Caroline Detention Facility	Washington Field Office	11093 SW Lewis Memorial Dr	Bowling Green	 VA 22427	United States
+Cass County Detention Center	Chicago Field Office	100 Court Park	Logansport	 IN 46947	United States
