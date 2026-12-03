@@ -32,7 +32,7 @@ locations <- tibble(
     html_text2()
 )
 
-# Function to scrape location names, field office, and addresses,
+# Function to scrape page num, location names, field office, and addresses,
 # then loop over 9 pages of facilities images and contents
 base_url <- "https://www.ice.gov/detention-facilities"
 
@@ -78,3 +78,4 @@ all_locations <- map_dfr(0:8, scrape_page)
 # Write locations tibble to a tab-delimited text file w/date 
 output_locations <- paste0("all_locations", Sys.Date(), ".txt")
 write_tsv(all_locations, output_locations)
+
